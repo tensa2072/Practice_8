@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Каталог курсов</string>
+    <string name="category_development">Разработка</string>
+    <string name="category_design">Дизайн</string>
+    <string name="category_analytics">Аналитика</string>
+    <string name="course_1">Основы Java</string>
+    <string name="info_1">Иван Петров · 32 ч</string>
+    <string name="course_2">Дизайн в Figma</string>
+    <string name="info_2">Анна Белова · 48 ч</string>
+    <string name="course_3">Основы SQL</string>
+    <string name="info_3">Ольга Орлова · 24 ч</string>
+    <string name="price_1">6 900 ₽</string>
+    <string name="price_2">9 500 ₽</string>
+    <string name="price_3">4 800 ₽</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="share_text">Каталог курсов: %1$s</string>
+    <string name="about_title">О курсах</string>
+    <string name="theme_name">Theme.Courses</string>
+    <string name="dialog_export_title">Экспорт каталога</string>
+    <string name="dialog_export_message">Сохранить каталог в файл?</string>
+    <string name="file_name">courses.txt</string>
+    <string name="theme_label">Тема: %1$s</string>
+    <string name="category_label">Категория: %1$s</string>
+    <string name="dark">dark</string>
+</resources>

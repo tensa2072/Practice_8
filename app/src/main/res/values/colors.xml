@@ -1,0 +1,9 @@
+<resources>
+    <color name="course_primary">#204568</color>
+    <color name="course_on_primary">#FFFFFF</color>
+    <color name="course_surface">#F3F7FB</color>
+    <color name="course_on_surface">#182E45</color>
+    <color name="course_accent">#006B60</color>
+    <color name="course_sale">#3757A5</color>
+</resources>
+

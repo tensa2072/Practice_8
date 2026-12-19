@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Courses" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/course_primary</item>
+        <item name="colorPrimaryDark">@color/course_primary</item>
+        <item name="colorAccent">@color/course_accent</item>
+        <item name="android:windowBackground">@color/course_surface</item>
+        <item name="android:textColorPrimary">@color/course_on_surface</item>
+    </style>
+</resources>
+
